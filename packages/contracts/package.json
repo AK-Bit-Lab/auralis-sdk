@@ -2,15 +2,16 @@
   "name": "@bamzzstudio/auralis-contracts",
   "version": "0.1.1",
   "description": "Auralis contract ABI, deployment defaults, and Celo contract metadata.",
+  "author": "ak-bit-lab",
   "type": "module",
-  "homepage": "https://github.com/adekunlebamz/auralis-sdk/tree/main/packages/contracts#readme",
+  "homepage": "https://github.com/ak-bit-lab/auralis-sdk/tree/main/packages/contracts#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/adekunlebamz/auralis-sdk.git",
+    "url": "git+https://github.com/ak-bit-lab/auralis-sdk.git",
     "directory": "packages/contracts"
   },
   "bugs": {
-    "url": "https://github.com/adekunlebamz/auralis-sdk/issues"
+    "url": "https://github.com/ak-bit-lab/auralis-sdk/issues"
   },
   "publishConfig": {
     "access": "public"

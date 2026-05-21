@@ -4,7 +4,7 @@ Reusable TypeScript utilities for the Auralis MiniPay app.
 
 Auralis turns a short text seed into NFT metadata, deterministic SVG artwork, a prompt hash, and a Celo mint transaction payload. The SDK is intentionally separate from the app so future Auralis products can reuse the same ABI, metadata, agent constants, and mint helpers.
 
-GitHub: https://github.com/adekunlebamz/auralis-sdk
+GitHub: https://github.com/ak-bit-lab/auralis-sdk
 
 ## Package Layout
 

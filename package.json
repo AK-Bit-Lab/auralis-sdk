@@ -2,6 +2,7 @@
   "name": "@bamzzstudio/auralis-sdk",
   "version": "0.1.5",
   "description": "Umbrella TypeScript SDK for Auralis MiniPay NFT minting, agent metadata, artwork, and Celo contract interaction.",
+  "author": "ak-bit-lab",
   "type": "module",
   "workspaces": [
     "packages/core",
@@ -9,13 +10,13 @@
     "packages/contracts",
     "packages/agent"
   ],
-  "homepage": "https://github.com/adekunlebamz/auralis-sdk#readme",
+  "homepage": "https://github.com/ak-bit-lab/auralis-sdk#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/adekunlebamz/auralis-sdk.git"
+    "url": "git+https://github.com/ak-bit-lab/auralis-sdk.git"
   },
   "bugs": {
-    "url": "https://github.com/adekunlebamz/auralis-sdk/issues"
+    "url": "https://github.com/ak-bit-lab/auralis-sdk/issues"
   },
   "publishConfig": {
     "access": "public"

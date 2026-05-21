@@ -2,15 +2,16 @@
   "name": "@bamzzstudio/auralis-artifacts",
   "version": "0.1.4",
   "description": "Auralis deterministic artwork and NFT metadata generation helpers.",
+  "author": "ak-bit-lab",
   "type": "module",
-  "homepage": "https://github.com/adekunlebamz/auralis-sdk/tree/main/packages/artifacts#readme",
+  "homepage": "https://github.com/ak-bit-lab/auralis-sdk/tree/main/packages/artifacts#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/adekunlebamz/auralis-sdk.git",
+    "url": "git+https://github.com/ak-bit-lab/auralis-sdk.git",
     "directory": "packages/artifacts"
   },
   "bugs": {
-    "url": "https://github.com/adekunlebamz/auralis-sdk/issues"
+    "url": "https://github.com/ak-bit-lab/auralis-sdk/issues"
   },
   "publishConfig": {
     "access": "public"
